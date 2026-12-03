@@ -116,11 +116,6 @@ If you have any questions about this Privacy Policy, please contact us:
 - **Discord:** sphonex.
 - **Email:** greensphonex@gmail.com
 
-## 12. Data Controller
-
-The data controller for the purposes of data protection law is:
-Michal Dominik Rybár
-
 ## 13. Legal Basis for Processing
 
 Our legal basis for collecting and using the information described in this policy depends on the information being processed:
