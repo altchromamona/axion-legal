@@ -1,10 +1,10 @@
-# Damnbot Discord Bot - Terms of Service and Rules
+# Axion Discord Bot - Terms of Service and Rules
 
-Last Updated: October 11, 2025
+Last Updated: 5th December, 2026
 
 ## 1. Acceptance of Terms
 
-By inviting Damnbot to your Discord server or using any of its features, you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you must not use or access the bot.
+By inviting Axion to your Discord server or using any of its features, you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, you must not use or access the bot.
 
 ## 2. Description of Service
 
