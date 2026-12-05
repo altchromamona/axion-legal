@@ -1,10 +1,10 @@
-# Damnbot Discord Bot - Privacy Policy
+# Axion Discord Bot - Privacy Policy
 
-Last Updated: October 11, 2025
+Last Updated: 5th December, 2026
 
 ## 1. Introduction
 
-This Privacy Policy describes how Damnbot ("we", "our", or "us") collects, uses, and shares information about users of our Discord bot ("Bot"). By using Damnbot, you agree to the collection and use of information in accordance with this policy.
+This Privacy Policy describes how Axion ("we", "our", or "us") collects, uses, and shares information about users of our Discord bot ("Bot"). By using Damnbot, you agree to the collection and use of information in accordance with this policy.
 
 ## 2. Information We Collect
 
